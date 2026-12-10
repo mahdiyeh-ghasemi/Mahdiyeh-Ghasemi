@@ -75,6 +75,7 @@ I enjoy exploring the connection between fundamental physics, experimental resea
 - Quantum System Simulation
 - Scientific Data Analysis
 - SpectraSuite
+- Data Scientist
 
 ## Quantum Computing
 
